@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
-<bwFrame xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" default_layout="pxabnsnfns01001100101" textdirection="ltr" device="false" fontscale="100" kbshortcuts="false" skip_nav_enabled="true" chromeless="false" outputtype="undefined" theme="classic">
+<bwFrame xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" default_layout="pxabnsnfns01001110101" textdirection="ltr" device="false" fontscale="100" kbshortcuts="false" skip_nav_enabled="true" chromeless="false" outputtype="undefined" theme="classic">
   <layouts>
-    <layout name="npnxnanbsnfns01001100101" font="Open Sans" controllayout="npnxnanbsnfns01001100101" colorscheme="pxabnsnfns01001100101" string_table="pxabnsnfns01001100101" />
-    <layout name="pxabnsnfns01001100101" font="Open Sans" controllayout="pxabnsnfns01001100101" colorscheme="pxabnsnfns01001100101" string_table="pxabnsnfns01001100101" />
-    <layout name="npxnabnsnfns01001100101" font="Open Sans" controllayout="npxnabnsnfns01001100101" colorscheme="pxabnsnfns01001100101" string_table="pxabnsnfns01001100101" />
-    <layout name="npnxnanbnsnfns01001100101" font="Open Sans" controllayout="npnxnanbnsnfns01001100101" colorscheme="pxabnsnfns01001100101" string_table="pxabnsnfns01001100101" />
-    <layout name="pxabnsnfns01001100100" font="Open Sans" controllayout="pxabnsnfns01001100100" colorscheme="pxabnsnfns01001100101" string_table="pxabnsnfns01001100101" />
+    <layout name="npnxnanbsnfns01001110101" font="Open Sans" controllayout="npnxnanbsnfns01001110101" colorscheme="pxabnsnfns01001110101" string_table="pxabnsnfns01001110101" />
+    <layout name="pxabnsnfns01001110101" font="Open Sans" controllayout="pxabnsnfns01001110101" colorscheme="pxabnsnfns01001110101" string_table="pxabnsnfns01001110101" />
+    <layout name="npxnabnsnfns01001110101" font="Open Sans" controllayout="npxnabnsnfns01001110101" colorscheme="pxabnsnfns01001110101" string_table="pxabnsnfns01001110101" />
+    <layout name="npnxnanbnsnfns01001110101" font="Open Sans" controllayout="npnxnanbnsnfns01001110101" colorscheme="pxabnsnfns01001110101" string_table="pxabnsnfns01001110101" />
+    <layout name="pxabnsnfns01001110100" font="Open Sans" controllayout="pxabnsnfns01001110100" colorscheme="pxabnsnfns01001110101" string_table="pxabnsnfns01001110101" />
   </layouts>
   <control_options>
     <optiongroups>
@@ -37,7 +37,7 @@
             <listitems>
               <listitem name="resources" value="true" group="linkright" />
               <listitem name="outline" value="true" group="sidebar" />
-              <listitem name="glossary" value="false" group="sidebar" />
+              <listitem name="glossary" value="true" group="sidebar" />
               <listitem name="transcript" value="false" group="sidebar" />
             </listitems>
           </optionlist>
@@ -90,7 +90,7 @@
     </optiongroups>
   </control_options>
   <control_layouts>
-    <control_layout name="npnxnanbsnfns01001100101">
+    <control_layout name="npnxnanbsnfns01001110101">
       <control name="volume" enabled="true" />
       <control name="seekbar" enabled="false" />
       <control name="replay" enabled="false" />
@@ -104,7 +104,7 @@
       <control name="finish" enabled="false" />
       <control name="submitall" enabled="false" />
       <control name="resources" enabled="true" />
-      <control name="glossary" enabled="false" />
+      <control name="glossary" enabled="true" />
       <control name="transcript" enabled="false" />
       <control name="outline" enabled="true">
         <controls>
@@ -113,7 +113,7 @@
       </control>
       <control name="close_btn" enabled="true" />
     </control_layout>
-    <control_layout name="pxabnsnfns01001100101">
+    <control_layout name="pxabnsnfns01001110101">
       <control name="volume" enabled="true" />
       <control name="seekbar" enabled="false" />
       <control name="replay" enabled="false" />
@@ -127,7 +127,7 @@
       <control name="finish" enabled="false" />
       <control name="submitall" enabled="false" />
       <control name="resources" enabled="true" />
-      <control name="glossary" enabled="false" />
+      <control name="glossary" enabled="true" />
       <control name="transcript" enabled="false" />
       <control name="outline" enabled="true">
         <controls>
@@ -136,7 +136,7 @@
       </control>
       <control name="close_btn" enabled="true" />
     </control_layout>
-    <control_layout name="npxnabnsnfns01001100101">
+    <control_layout name="npxnabnsnfns01001110101">
       <control name="volume" enabled="true" />
       <control name="seekbar" enabled="false" />
       <control name="replay" enabled="false" />
@@ -150,7 +150,7 @@
       <control name="finish" enabled="false" />
       <control name="submitall" enabled="false" />
       <control name="resources" enabled="true" />
-      <control name="glossary" enabled="false" />
+      <control name="glossary" enabled="true" />
       <control name="transcript" enabled="false" />
       <control name="outline" enabled="true">
         <controls>
@@ -159,7 +159,7 @@
       </control>
       <control name="close_btn" enabled="true" />
     </control_layout>
-    <control_layout name="npnxnanbnsnfns01001100101">
+    <control_layout name="npnxnanbnsnfns01001110101">
       <control name="volume" enabled="true" />
       <control name="seekbar" enabled="false" />
       <control name="replay" enabled="false" />
@@ -173,7 +173,7 @@
       <control name="finish" enabled="false" />
       <control name="submitall" enabled="false" />
       <control name="resources" enabled="true" />
-      <control name="glossary" enabled="false" />
+      <control name="glossary" enabled="true" />
       <control name="transcript" enabled="false" />
       <control name="outline" enabled="true">
         <controls>
@@ -182,7 +182,7 @@
       </control>
       <control name="close_btn" enabled="true" />
     </control_layout>
-    <control_layout name="pxabnsnfns01001100100">
+    <control_layout name="pxabnsnfns01001110100">
       <control name="volume" enabled="true" />
       <control name="seekbar" enabled="false" />
       <control name="replay" enabled="false" />
@@ -196,7 +196,7 @@
       <control name="finish" enabled="false" />
       <control name="submitall" enabled="false" />
       <control name="resources" enabled="true" />
-      <control name="glossary" enabled="false" />
+      <control name="glossary" enabled="true" />
       <control name="transcript" enabled="false" />
       <control name="outline" enabled="true">
         <controls>
@@ -207,7 +207,7 @@
     </control_layout>
   </control_layouts>
   <colorschemes>
-    <colorscheme name="pxabnsnfns01001100101">
+    <colorscheme name="pxabnsnfns01001110101">
       <color_group name="infopanel">
         <group_colors>
           <color name="link_text">
@@ -1113,7 +1113,7 @@
     </colorscheme>
   </colorschemes>
   <string_tables>
-    <string_table name="pxabnsnfns01001100101">
+    <string_table name="pxabnsnfns01001110101">
       <string id="acc_active">active</string>
       <string id="check_include">Check to include</string>
       <string id="clear">Clear and return to menu</string>
@@ -1169,6 +1169,11 @@
         <file bold="false" italic="false" />
       </files>
     </font>
+    <font name="Arial">
+      <files>
+        <file bold="false" italic="false" />
+      </files>
+    </font>
   </fonts>
   <sounds enabled="true" />
   <nav_data>
@@ -1186,10 +1191,12 @@
             <slidelink slideid="_player.6JddhzuKcdG.6LRMAxOGXL1" displaytext="MOD-1040 Hardware Overview: analyzer" expand="false" type="slide" />
             <slidelink slideid="_player.6JddhzuKcdG.6oJYcUeprAM" displaytext="MOD-1040 Hardware Overview: set" expand="false" type="slide" />
             <slidelink slideid="_player.6JddhzuKcdG.5rK4ecJOmF9" displaytext="Installation Options" expand="false" type="slide" />
+            <slidelink slideid="_player.6JddhzuKcdG.6OENctFUTTe" displaytext="Which component provides optical isolation of the internal electronics from the process gas?" expand="false" type="slide" />
             <slidelink slideid="_player.6JddhzuKcdG.5lcvI9nJakG" displaytext="Mechanical Installation" expand="false" type="slide" />
             <slidelink slideid="_player.6JddhzuKcdG.5luDNT2KF0X" displaytext="Electrical Connections" expand="false" type="slide" />
             <slidelink slideid="_player.6JddhzuKcdG.62VTanwGks4" displaytext="Startup procedure" expand="false" type="slide" />
             <slidelink slideid="_player.6JddhzuKcdG.6lch6o5bG07" displaytext="Temperature &amp; Pressure Effect" expand="false" type="slide" />
+            <slidelink slideid="_player.6JddhzuKcdG.6dUSy9GS51R" displaytext="Scenario: A MOD-1040 analyzer was calibrated at 25°C and Atmospheric pressure Process conditions changed to 50°C and 10 barg No compensation was applied. What would happen?" expand="false" type="slide" />
             <slidelink slideid="_player.6JddhzuKcdG.6MPizMFvS9f" displaytext=" Connecting the MOD1040 via USB-to-RS485 adapter" expand="false" type="slide" />
             <slidelink slideid="_player.6JddhzuKcdG.66MXkK9ndgT" displaytext=" Connecting the MOD1040 to a PC: identifying the COM port" expand="false" type="slide" />
             <slidelink slideid="_player.6JddhzuKcdG.5yRN47OfcQc" displaytext=" Connecting the MOD1040 to a PC: establishing a connection" expand="false" type="slide" />
@@ -1201,24 +1208,22 @@
             <slidelink slideid="_player.6JddhzuKcdG.66oZay6FCsl" displaytext="Setting up your MOD-1040: temperature input calibration" expand="false" type="slide" />
             <slidelink slideid="_player.6JddhzuKcdG.6aSAZz77hgc" displaytext="Setting up your MOD-1040: temperature input calibration" expand="false" type="slide" />
             <slidelink slideid="_player.6JddhzuKcdG.6bHwKR8kxHA" displaytext="Setting up your MOD-1040: input set-up verification" expand="false" type="slide" />
+            <slidelink slideid="_player.6JddhzuKcdG.6pgyX76i9Ck" displaytext="Identify and enter for presented configuration value of pressure (in barg), corresponding to the high current readings (picture can be zoomed in):" expand="false" type="slide" />
+            <slidelink slideid="_player.6JddhzuKcdG.5VveLMQ0XzN" displaytext="MOD-1040: oxygen sensor calibration setup" expand="false" type="slide" />
             <slidelink slideid="_player.6JddhzuKcdG.5YAOQbc0cHz" displaytext="MOD-1040: oxygen sensor calibration" expand="false" type="slide" />
             <slidelink slideid="_player.6JddhzuKcdG.6OuOzgHGq5f" displaytext="MOD-1040: calibration via the app" expand="false" type="slide" />
             <slidelink slideid="_player.6JddhzuKcdG.6OWQlXFUP36" displaytext="MOD1040 Calibration: recommended interface setup" expand="false" type="slide" />
             <slidelink slideid="_player.6JddhzuKcdG.6FyMK4tpbUG" displaytext="MOD-1040: calibration via Modbus Poll: auto-mode" expand="false" type="slide" />
             <slidelink slideid="_player.6JddhzuKcdG.6AsE9YGN8d8" displaytext="MOD-1040: calibration via Modbus Poll: manual mode" expand="false" type="slide" />
+            <slidelink slideid="_player.6JddhzuKcdG.6q00ohljwQT" displaytext="Place the calibration steps in correct order" expand="false" type="slide" />
             <slidelink slideid="_player.6JddhzuKcdG.5awdFwiIm9Z" displaytext="Signal Processing: Intensity Adjustment" expand="false" type="slide" />
             <slidelink slideid="_player.6JddhzuKcdG.6Pjym6psikk" displaytext="Maintenance" expand="false" type="slide" />
+            <slidelink slideid="_player.6JddhzuKcdG.6NsbxNkBL1U" displaytext="Spot Change" expand="false" type="slide" />
             <slidelink slideid="_player.6JddhzuKcdG.6GJuLiXY0VN" displaytext="Troubleshooting" expand="false" type="slide" />
             <slidelink slideid="_player.6JddhzuKcdG.5u7BC1VKrp4" displaytext="Troubleshooting: Scenarios" expand="false" type="slide" />
             <slidelink slideid="_player.6JddhzuKcdG.6DS3jfHV0JF" displaytext="Troubleshooting: Scenarios" expand="false" type="slide" />
-            <slidelink slideid="_player.6JddhzuKcdG.6Cko4AYAkoy" displaytext="End of Training" expand="false" type="slide" />
             <slidelink slideid="_player.6JddhzuKcdG.6qbnYknPYyf" displaytext="Scenario: It is reported that O2 reading is unavailable and Modbus shows communication errors What should be checked first?" expand="false" type="slide" />
-            <slidelink slideid="_player.6JddhzuKcdG.5VveLMQ0XzN" displaytext="MOD-1040: oxygen sensor calibration setup" expand="false" type="slide" />
-            <slidelink slideid="_player.6JddhzuKcdG.6q00ohljwQT" displaytext="Place the calibration steps in correct order" expand="false" type="slide" />
-            <slidelink slideid="_player.6JddhzuKcdG.6pgyX76i9Ck" displaytext="Identify and enter for presented configuration value of pressure (in barg), corresponding to the high current readings (picture can be zoomed in):" expand="false" type="slide" />
-            <slidelink slideid="_player.6JddhzuKcdG.6dUSy9GS51R" displaytext="Scenario: A MOD-1040 analyzer was calibrated at 25°C and Atmospheric pressure Process conditions changed to 50°C and 10 barg No compensation was applied. What would happen?" expand="false" type="slide" />
-            <slidelink slideid="_player.6JddhzuKcdG.6OENctFUTTe" displaytext="Which component provides optical isolation of the internal electronics from the process gas?" expand="false" type="slide" />
-            <slidelink slideid="_player.6JddhzuKcdG.6NsbxNkBL1U" displaytext="Spot Change" expand="false" type="slide" />
+            <slidelink slideid="_player.6JddhzuKcdG.6Cko4AYAkoy" displaytext="End of Training" expand="false" type="slide" />
           </links>
         </slidelink>
       </links>
@@ -1242,5 +1247,11 @@
     </resources>
   </resource_data>
   <transcript_data />
-  <glossary_data />
+  <glossary_data>
+    <terms>
+      <term title="Partial Pressure">the notional pressure of that constituent gas as if it alone occupied the entire volume of the original mixture at the same temperature</term>
+      <term title="Quenching"> in chemistry, the process of rapidly stopping a chemical reaction or deactivating an excited molecule (Source: scienceInsights.org)
+</term>
+    </terms>
+  </glossary_data>
 </bwFrame>
