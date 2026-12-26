@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
-<bwFrame xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" default_layout="pxabnsnfns01001000101" textdirection="ltr" device="false" fontscale="100" kbshortcuts="false" skip_nav_enabled="true" chromeless="false" outputtype="undefined" theme="classic">
+<bwFrame xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" default_layout="pxabnsnfns01001100101" textdirection="ltr" device="false" fontscale="100" kbshortcuts="false" skip_nav_enabled="true" chromeless="false" outputtype="undefined" theme="classic">
   <layouts>
-    <layout name="npnxnanbsnfns01001000101" font="Open Sans" controllayout="npnxnanbsnfns01001000101" colorscheme="pxabnsnfns01001000101" string_table="pxabnsnfns01001000101" />
-    <layout name="pxabnsnfns01001000101" font="Open Sans" controllayout="pxabnsnfns01001000101" colorscheme="pxabnsnfns01001000101" string_table="pxabnsnfns01001000101" />
-    <layout name="npxnabnsnfns01001000101" font="Open Sans" controllayout="npxnabnsnfns01001000101" colorscheme="pxabnsnfns01001000101" string_table="pxabnsnfns01001000101" />
-    <layout name="npnxnanbnsnfns01001000101" font="Open Sans" controllayout="npnxnanbnsnfns01001000101" colorscheme="pxabnsnfns01001000101" string_table="pxabnsnfns01001000101" />
-    <layout name="pxabnsnfns01001000100" font="Open Sans" controllayout="pxabnsnfns01001000100" colorscheme="pxabnsnfns01001000101" string_table="pxabnsnfns01001000101" />
+    <layout name="npnxnanbsnfns01001100101" font="Open Sans" controllayout="npnxnanbsnfns01001100101" colorscheme="pxabnsnfns01001100101" string_table="pxabnsnfns01001100101" />
+    <layout name="pxabnsnfns01001100101" font="Open Sans" controllayout="pxabnsnfns01001100101" colorscheme="pxabnsnfns01001100101" string_table="pxabnsnfns01001100101" />
+    <layout name="npxnabnsnfns01001100101" font="Open Sans" controllayout="npxnabnsnfns01001100101" colorscheme="pxabnsnfns01001100101" string_table="pxabnsnfns01001100101" />
+    <layout name="npnxnanbnsnfns01001100101" font="Open Sans" controllayout="npnxnanbnsnfns01001100101" colorscheme="pxabnsnfns01001100101" string_table="pxabnsnfns01001100101" />
+    <layout name="pxabnsnfns01001100100" font="Open Sans" controllayout="pxabnsnfns01001100100" colorscheme="pxabnsnfns01001100101" string_table="pxabnsnfns01001100101" />
   </layouts>
   <control_options>
     <optiongroups>
@@ -24,7 +24,7 @@
                   <property name="height" value="244" />
                 </properties>
               </option>
-              <option name="html5_logo_url" value="mobile/6EakQLd4wJh.png" />
+              <option name="html5_logo_url" value="mobile/6Tzy5AgpwGK.png" />
             </options>
           </option>
           <option name="sidebar_enabled" value="true">
@@ -35,7 +35,7 @@
           </option>
           <optionlist name="tabs">
             <listitems>
-              <listitem name="resources" value="false" group="linkright" />
+              <listitem name="resources" value="true" group="linkright" />
               <listitem name="outline" value="true" group="sidebar" />
               <listitem name="glossary" value="false" group="sidebar" />
               <listitem name="transcript" value="false" group="sidebar" />
@@ -90,7 +90,7 @@
     </optiongroups>
   </control_options>
   <control_layouts>
-    <control_layout name="npnxnanbsnfns01001000101">
+    <control_layout name="npnxnanbsnfns01001100101">
       <control name="volume" enabled="true" />
       <control name="seekbar" enabled="false" />
       <control name="replay" enabled="false" />
@@ -103,7 +103,7 @@
       <control name="submit" enabled="true" />
       <control name="finish" enabled="false" />
       <control name="submitall" enabled="false" />
-      <control name="resources" enabled="false" />
+      <control name="resources" enabled="true" />
       <control name="glossary" enabled="false" />
       <control name="transcript" enabled="false" />
       <control name="outline" enabled="true">
@@ -113,7 +113,7 @@
       </control>
       <control name="close_btn" enabled="true" />
     </control_layout>
-    <control_layout name="pxabnsnfns01001000101">
+    <control_layout name="pxabnsnfns01001100101">
       <control name="volume" enabled="true" />
       <control name="seekbar" enabled="false" />
       <control name="replay" enabled="false" />
@@ -126,7 +126,7 @@
       <control name="submit" enabled="false" />
       <control name="finish" enabled="false" />
       <control name="submitall" enabled="false" />
-      <control name="resources" enabled="false" />
+      <control name="resources" enabled="true" />
       <control name="glossary" enabled="false" />
       <control name="transcript" enabled="false" />
       <control name="outline" enabled="true">
@@ -136,7 +136,7 @@
       </control>
       <control name="close_btn" enabled="true" />
     </control_layout>
-    <control_layout name="npxnabnsnfns01001000101">
+    <control_layout name="npxnabnsnfns01001100101">
       <control name="volume" enabled="true" />
       <control name="seekbar" enabled="false" />
       <control name="replay" enabled="false" />
@@ -149,7 +149,7 @@
       <control name="submit" enabled="false" />
       <control name="finish" enabled="false" />
       <control name="submitall" enabled="false" />
-      <control name="resources" enabled="false" />
+      <control name="resources" enabled="true" />
       <control name="glossary" enabled="false" />
       <control name="transcript" enabled="false" />
       <control name="outline" enabled="true">
@@ -159,7 +159,7 @@
       </control>
       <control name="close_btn" enabled="true" />
     </control_layout>
-    <control_layout name="npnxnanbnsnfns01001000101">
+    <control_layout name="npnxnanbnsnfns01001100101">
       <control name="volume" enabled="true" />
       <control name="seekbar" enabled="false" />
       <control name="replay" enabled="false" />
@@ -172,7 +172,7 @@
       <control name="submit" enabled="false" />
       <control name="finish" enabled="false" />
       <control name="submitall" enabled="false" />
-      <control name="resources" enabled="false" />
+      <control name="resources" enabled="true" />
       <control name="glossary" enabled="false" />
       <control name="transcript" enabled="false" />
       <control name="outline" enabled="true">
@@ -182,7 +182,7 @@
       </control>
       <control name="close_btn" enabled="true" />
     </control_layout>
-    <control_layout name="pxabnsnfns01001000100">
+    <control_layout name="pxabnsnfns01001100100">
       <control name="volume" enabled="true" />
       <control name="seekbar" enabled="false" />
       <control name="replay" enabled="false" />
@@ -195,7 +195,7 @@
       <control name="submit" enabled="false" />
       <control name="finish" enabled="false" />
       <control name="submitall" enabled="false" />
-      <control name="resources" enabled="false" />
+      <control name="resources" enabled="true" />
       <control name="glossary" enabled="false" />
       <control name="transcript" enabled="false" />
       <control name="outline" enabled="true">
@@ -207,7 +207,7 @@
     </control_layout>
   </control_layouts>
   <colorschemes>
-    <colorscheme name="pxabnsnfns01001000101">
+    <colorscheme name="pxabnsnfns01001100101">
       <color_group name="infopanel">
         <group_colors>
           <color name="link_text">
@@ -1113,53 +1113,53 @@
     </colorscheme>
   </colorschemes>
   <string_tables>
-    <string_table name="pxabnsnfns01001000101">
+    <string_table name="pxabnsnfns01001100101">
       <string id="acc_active">active</string>
-      <string id="acc_closed_captions">Closed captions. Press the spacebar to toggle captions on and off.</string>
-      <string id="acc_definition">definition</string>
-      <string id="acc_finish">finish</string>
-      <string id="acc_next">next</string>
-      <string id="acc_pause">pause</string>
-      <string id="acc_play">play</string>
-      <string id="acc_previous">previous</string>
-      <string id="acc_replay">replay</string>
-      <string id="acc_resources">resources</string>
-      <string id="acc_search_input">search</string>
-      <string id="acc_skipnavigation">Skip navigation. Press enter to return to the slide.</string>
-      <string id="acc_submit">submit</string>
-      <string id="acc_submitall">submit all</string>
-      <string id="acc_volume">volume</string>
-      <string id="bio">Bio</string>
       <string id="check_include">Check to include</string>
       <string id="clear">Clear and return to menu</string>
       <string id="close">Close</string>
-      <string id="closed_captions">Captions</string>
+      <string id="acc_closed_captions">Closed captions. Press the spacebar to toggle captions on and off.</string>
       <string id="continue">Continue</string>
       <string id="continueresponsive">Continue</string>
-      <string id="definition">Definition</string>
-      <string id="disabled_orientation">Please rotate your device</string>
       <string id="exit">Exit</string>
       <string id="filter">Filter</string>
       <string id="finish">FINISH</string>
+      <string id="acc_finish">finish</string>
+      <string id="definition">Definition</string>
+      <string id="acc_definition">definition</string>
       <string id="glossary">Glossary</string>
-      <string id="more_info">More info</string>
-      <string id="next">NEXT</string>
+      <string id="terms">Terms</string>
       <string id="outline">Menu</string>
+      <string id="disabled_orientation">Please rotate your device</string>
+      <string id="next">NEXT</string>
+      <string id="acc_next">next</string>
+      <string id="transcript_chk">Notes</string>
+      <string id="transcript">Notes</string>
+      <string id="bio">Bio</string>
+      <string id="more_info">More info</string>
+      <string id="closed_captions">Captions</string>
+      <string id="acc_pause">pause</string>
+      <string id="acc_play">play</string>
+      <string id="send_an_email">Send an email</string>
       <string id="prev">PREV</string>
+      <string id="acc_previous">previous</string>
       <string id="question_list">Question List</string>
+      <string id="acc_replay">replay</string>
       <string id="resources">Resources</string>
+      <string id="acc_resources">resources</string>
       <string id="restart">Restart</string>
       <string id="resume">Resume</string>
       <string id="search">Search...</string>
+      <string id="acc_search_input">search</string>
       <string id="search_in">Search in:</string>
       <string id="search_results">Search Results</string>
-      <string id="send_an_email">Send an email</string>
+      <string id="acc_skipnavigation">Skip navigation. Press enter to return to the slide.</string>
       <string id="slide_text_chk">Slide Text</string>
-      <string id="submit">SUBMIT</string>
       <string id="submitall">SUBMIT ALL</string>
-      <string id="terms">Terms</string>
-      <string id="transcript">Notes</string>
-      <string id="transcript_chk">Notes</string>
+      <string id="acc_submitall">submit all</string>
+      <string id="submit">SUBMIT</string>
+      <string id="acc_submit">submit</string>
+      <string id="acc_volume">volume</string>
     </string_table>
   </string_tables>
   <fonts>
@@ -1213,16 +1213,36 @@
             <slidelink slideid="_player.6JddhzuKcdG.6DS3jfHV0JF" displaytext="Troubleshooting: Scenarios" expand="false" type="slide" />
             <slidelink slideid="_player.6JddhzuKcdG.6Cko4AYAkoy" displaytext="End of Training" expand="false" type="slide" />
             <slidelink slideid="_player.6JddhzuKcdG.6qbnYknPYyf" displaytext="Scenario: It is reported that O2 reading is unavailable and Modbus shows communication errors What should be checked first?" expand="false" type="slide" />
+            <slidelink slideid="_player.6JddhzuKcdG.5VveLMQ0XzN" displaytext="MOD-1040: oxygen sensor calibration setup" expand="false" type="slide" />
             <slidelink slideid="_player.6JddhzuKcdG.6q00ohljwQT" displaytext="Place the calibration steps in correct order" expand="false" type="slide" />
             <slidelink slideid="_player.6JddhzuKcdG.6pgyX76i9Ck" displaytext="Identify and enter for presented configuration value of pressure (in barg), corresponding to the high current readings (picture can be zoomed in):" expand="false" type="slide" />
             <slidelink slideid="_player.6JddhzuKcdG.6dUSy9GS51R" displaytext="Scenario: A MOD-1040 analyzer was calibrated at 25°C and Atmospheric pressure Process conditions changed to 50°C and 10 barg No compensation was applied. What would happen?" expand="false" type="slide" />
             <slidelink slideid="_player.6JddhzuKcdG.6OENctFUTTe" displaytext="Which component provides optical isolation of the internal electronics from the process gas?" expand="false" type="slide" />
+            <slidelink slideid="_player.6JddhzuKcdG.6NsbxNkBL1U" displaytext="Spot Change" expand="false" type="slide" />
           </links>
         </slidelink>
+        <slidelink slideid="" displaytext="MOD-1040 Service Training_Offline_rev1" expand="true" type="slide" />
+        <slidelink slideid="" displaytext="MOD-1040 Service Training_Offline_rev1" expand="true" type="slide" />
       </links>
     </outline>
   </nav_data>
-  <resource_data description="" />
+  <resource_data description="&lt;p align='left'&gt;&lt;font face='Open Sans' style='font-size: 11px;' size='11' color='#444444'&gt;Here are some useful links and documents:&lt;/font&gt;&lt;/p&gt;">
+    <resources>
+      <resource url="https://www.modbustools.com/modbus_poll.html" image="story_content/url.png" title="Modbus Poll Software" />
+      <resource url="https://a.aliexpress.com/_c4cGf1Gf" image="story_content/url.png" title="USB-to-RS485 adapter option on Ali Express" />
+      <resource url="https://www.amazon.com/Industrial-USB-RS485-Converter-Communication/dp/B081MB6PN2/ref=sr_1_3?crid=1EBOY9FVLZI4U&amp;dib=eyJ2IjoiMSJ9.0gf4fnvg6KsTJHezRkMnapipqcaLiiVkHq7fPYclM1jemtc6rL5fmvSnlcdhAqr8bDPpu-flSfH5DsTpNmILWZGmZVRPvqVqbo_BWHR2iBxpBCRbtx46-Q50ogJI1usXnbjM6IsVdgFHBgmiPLIZ7rvP3Y6ELZ7p_0WIQytmaLaltkQlOiwEJ4SG-EUC24noWTGyY5qGrVV2R73HCRsv0NxjdEsOrEhsPH3GNU5lmx4.B2wG24zAH_szXpR8Z-jb7DA1eyBts3vnpDWwGDyrXZo&amp;dib_tag=se&amp;keywords=rs485+usb&amp;qid=1763970924&amp;refresh=1&amp;sprefix=rs485+usb%2Caps%2C285&amp;sr=8-3" image="story_content/url.png" title="USB-to-RS485 adapter option on Amazon" />
+      <resource url="https://fattyurl.com/Rt45uE9" image="story_content/url.png" title="MOD1040 Training - Pressure Input Calibration Video" />
+      <resource url="https://fattyurl.com/fov4GTL" image="story_content/url.png" title="MOD1040 Training Temperature Input Calibration Video" />
+      <resource url="https://play.google.com/store/apps/details?id=com.modcon.gas_analyzer&amp;pcampaignid=web_share" image="story_content/url.png" title="Google Play link to the Android App for Calibration" />
+      <resource url="https://fattyurl.com/IZgUh85" image="story_content/url.png" title="MOD1040 Training Auto Calibration Video" />
+      <resource url="https://fattyurl.com/1YpRMIH" image="story_content/url.png" title="MOD1040 Training Manual Calibration Video" />
+      <resource url="https://fattyurl.com/nRF6yhV" image="story_content/url.png" title="MOD1040 Training Intensity Adjustment Video" />
+      <resource url="https://fattyurl.com/HRm3tVX" image="story_content/url.png" title="Spot Change Video Procedure" />
+      <resource url="https://forms.cloud.microsoft/r/sy7MnD9Sh6" image="story_content/url.png" title="MOD-1040 Training Feedback" />
+      <resource url="https://www.modcon-systems.com/" image="story_content/url.png" title="Modcon Website" />
+      <resource url="https://modconsystems.sharepoint.com/sites/Productportfolio/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FProductportfolio%2FShared%20Documents%2FMOD%2D1040%2FManual%2FNew%20PCB%20version&amp;viewid=8865eb22%2Dc5b6%2D484e%2D9147%2Def9cec59f844&amp;ga=1&amp;share=cgr9Zbu94g4ARYQXyRzjIokEEgUBkkZUmNp%5FTvhsZ4ej2fv0oA" image="story_content/url.png" title="MOD-1040 Manual" />
+    </resources>
+  </resource_data>
   <transcript_data />
   <glossary_data />
 </bwFrame>
